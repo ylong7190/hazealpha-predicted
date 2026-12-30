@@ -1,6 +1,6 @@
 {
  "handle": "hazealpha",
- "bind_order": {
+ "order": {
   "accepted_at": "2026-12-23T14:30:05.350211Z",
   "agent_id": "agt_xsvi2rr23g2v7n4luwbapwzihe",
   "asset_class": "stock",
